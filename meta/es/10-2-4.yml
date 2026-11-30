@@ -33,8 +33,6 @@ UNIT_MEASURE: >-
 CLASS_SYSTEM: >-
 
 SOURCE_TYPE: >-
-  0506-Rentas en IRPF en la ciudad de València. Plan Valenciano de Estadística 2019-2022.
-   
   Atlas de Distribución de Renta de los Hogares del Instituto Nacional de Estadística.
 COLL_METHOD: >-
 
@@ -57,7 +55,7 @@ REC_USE_LIM: >-
    
   A medida que la tasa se incrementa, aumenta la carga que supone para la parte productiva de la población mantener a la parte económicamente dependiente: por un lado los niños y por otro los ancianos.
 DATA_COMP: >-
-  Cociente entre la población menor de 15 años y mayor de 65 años y el resto de la población.
+  Cociente entre la población dependiente (menor de 16 años y mayor de 64 años) y la población productiva (de 16 a 64 años).
 DATA_VALIDATION: >-
 
 ADJUSTMENT: >-
