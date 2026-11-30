@@ -3,7 +3,7 @@ SDG_GOAL: >-
 SDG_TARGET: >-
   global_targets.7-1-title
 SDG_INDICATOR: >-
-  Punts d'enllumenament públic
+  Puntos de alumbramiento público
 SDG_SERIES_DESCR: >-
 
 META_LAST_UPDATE: >-
@@ -27,13 +27,13 @@ CONTACT_MAIL: >-
 CONTACT_EMAIL: >-
 
 STAT_CONC_DEF: >- 
-  Total de punts d'enllumenament públic en el municipi.
+  Total de puntos de alumbramiento público en el municipio.
 UNIT_MEASURE: >-
-  Punts d'enllumenament
+  Puntos de alumbrado
 CLASS_SYSTEM: >-
 
 SOURCE_TYPE: >-
-  Servici d'Arquitectura i de Servicis Centrals Tècnics.
+  Servicio de Arquitectura y de Servicios Centrales Técnicos.
 COLL_METHOD: >-
 
 FREQ_COLL: >-
@@ -49,11 +49,9 @@ INST_MANDATE: >-
 RATIONALE: >-
 
 REC_USE_LIM: >-
-  La informació recull punts d'enllumenat públic viaris i en jardins, passos inferiors o monuments. Es presenten de manera conjunta punts d'enllumenat de vapor de sodi, vapor de mercuri, llums led o halògens metàl·lics.
-  
+  La información recoge puntos de alumbrado público viarios y en jardines, pasos inferiores o monumentos. Se presentan de manera conjunta puntos de alumbrado de vapor de sodio, vapor de mercurio, luces led o halógenos metálicos.
    
-  
-  Documentació relativa als punts d'enllumenat públic: [Enllumenat Públic](https://www.valencia.es/val/estadistica/anuari-estadistica?capitulo=8).
+  Documentación relativa a los puntos de alumbrado público: [Alumbrado Público](https://www.valencia.es/cas/estadistica/anuario-estadistica?capitulo=8).
 DATA_COMP: >-
   
 DATA_VALIDATION: >-
