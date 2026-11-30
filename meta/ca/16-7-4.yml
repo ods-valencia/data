@@ -3,7 +3,7 @@ SDG_GOAL: >-
 SDG_TARGET: >-
   global_targets.16-7-title
 SDG_INDICATOR: >-
-  Població adulta que considera que els polítics/as es preocupen per la gent
+  Població adulta que considera que els polítics/ques es preocupen per la gent
 SDG_SERIES_DESCR: >-
 
 META_LAST_UPDATE: >-
@@ -27,13 +27,12 @@ CONTACT_MAIL: >-
 CONTACT_EMAIL: >-
 
 STAT_CONC_DEF: >- 
-  Percentatge de persones de 18 o més anys d'edat que està en desacord o molt en desacord amb l'afirmació que els/as polítics/as no es preocupen molt de la gent com ells respecte al total de població de 18 o més anys d'edat que ha contestat a aqueixa qüestió.
+  Percentatge de persones de 18 o més anys d'edat que està en desacord o molt en desacord amb l'afirmació que els/les polítics/ques no es preocupen molt de la gent com ells respecte al total de població de 18 o més anys d'edat que ha contestat a aqueixa qüestió.
 UNIT_MEASURE: >-
   Percentatge
 CLASS_SYSTEM: >-
 
 SOURCE_TYPE: >-
-  9907-Datos estadísticos de la ciudad de València. Pla Valencià d'Estadística 2019-2022.
   Quarta Ona Baròmetre d'Opinió Ciutadana: Situació Política. (2018).
 COLL_METHOD: >-
 
@@ -58,7 +57,7 @@ REC_USE_LIM: >-
   
   Les entrevistes que es van recollir per a la informació del Baròmetre es van realitzar entre Febrer i Març de 2018, publicant-se el Baròmetre el mes de maig. Encara que els resultats es publiquen per a l'any 2018, les respostes comprenen l'interval Febrer/Març 2017 - Febrer/Març 2018. Es va entrevistar un total de 2301 persones empadronades a la ciutat de València.
 DATA_COMP: >-
-  Quocient del nombre de persones de 18 o més anys que contesten que estan en desacord o molt en desacord amb l'afirmació que els/as polítics/as no es preocupen molt de la gent com ells respecte al total de població de 18 o més anys d'edat que ofereix el seu grau d'acord amb aqueixa afirmació.
+  Quocient del nombre de persones de 18 o més anys que contesten que estan en desacord o molt en desacord amb l'afirmació que els/les polítics/ques no es preocupen molt de la gent com ells respecte al total de població de 18 o més anys d'edat que ofereix el seu grau d'acord amb aqueixa afirmació.
 DATA_VALIDATION: >-
 
 ADJUSTMENT: >-
