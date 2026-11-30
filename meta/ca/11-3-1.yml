@@ -33,7 +33,7 @@ UNIT_MEASURE: >-
 CLASS_SYSTEM: >-
 
 SOURCE_TYPE: >-
-  0211-Características de la población de Valencia. Padrón municipal de Valencia a 1 de enero de cada año. Pla Valencià d'Estadística 2019-2022.
+  Padrón municipal de Valencia a 1 de enero de cada año.
 COLL_METHOD: >-
 
 FREQ_COLL: >-
@@ -55,7 +55,7 @@ REC_USE_LIM: >-
   
    
   
-  Documentació metodològica sobre l'explotació estadística del Padró Municipal d'Habitants: [Padró Municipal](https://www.valencia.es/estadistica/Padron/2022/Padron2022Val.pdf).
+  Documentació metodològica sobre l'explotació estadística del Padró Municipal d'Habitants: [Padró Municipal](https://www.valencia.es/estadistica/Padron/2026/Padron2026Val.pdf).
 DATA_COMP: >-
   Quocient entre la població resident a 1 de gener de l'any de referència i la superfície de la ciutat de València, excepte la superfície del port i del llac de l'Albufera.
 DATA_VALIDATION: >-

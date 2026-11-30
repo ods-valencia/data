@@ -33,8 +33,6 @@ UNIT_MEASURE: >-
 CLASS_SYSTEM: >-
 
 SOURCE_TYPE: >-
-  0506-Rentas en IRPF en la ciudad de València. Pla Valencià d'Estadística 2019-2022.
-   
   Atles de Distribució de Renda de les Llars de l'Institut Nacional d'Estadística.
 COLL_METHOD: >-
 
@@ -61,7 +59,7 @@ REC_USE_LIM: >-
   
   A mesura que la taxa s'incrementa, augmenta la càrrega que suposa per a la part productiva de la població mantindre a la part econòmicament dependent: d'una banda els xiquets i per un altre els ancians.
 DATA_COMP: >-
-  Quocient entre la població menor de 15 anys i major de 65 anys i la resta de la població.
+  Quocient entre la població dependent (menor de 16 anys i major de 64 anys) i la població productiva (de 16 a 64 anys)
 DATA_VALIDATION: >-
 
 ADJUSTMENT: >-

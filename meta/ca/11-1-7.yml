@@ -33,7 +33,6 @@ UNIT_MEASURE: >-
 CLASS_SYSTEM: >-
 
 SOURCE_TYPE: >-
-  1504-Censo de inmuebles de la ciudad de València. Pla Valencià d'Estadística 2019-2022. 
   Explotació estadística Cadastre de Béns i Immobles.
 COLL_METHOD: >-
 
@@ -54,7 +53,9 @@ REC_USE_LIM: >-
   
    
   
-  El preu de l'habitatge lliure es calcula anualment com la mitjana dels preus dels quatre trimestres. L'IPC general es calcula anualment com la mitjana dels índexs mensuals.
+  El preu de l'habitatge lliure es calcula anualment com la mitjana dels preus dels quatre trimestres. L'IPC general es calcula anualment com la mitjana dels índexs mensuals. 
+  
+  Les dades del IPC tenen com període base l'any 2025.
   
   Documentació relativa  al Cens de Béns i Immobles: [Béns i Immobles](https://www.valencia.es/val/estadistica/anuari-estadistica?capitulo=4).
 DATA_COMP: >-
