@@ -33,9 +33,7 @@ UNIT_MEASURE: >-
 CLASS_SYSTEM: >-
 
 SOURCE_TYPE: >-
-  9907-Datos estadísticos de la ciudad de València. Plan Valenciano de Estadística 2019-2022.
-   
-  Séptima Ola Barómetro de Opinión Ciudadana: Educación y Formación. (2018).
+  Séptima Ola Barómetro de Opinión Ciudadana: Educación y Formación. (2018). Oficina de Estadística del Ayuntamiento de València.
 COLL_METHOD: >-
 
 FREQ_COLL: >-
@@ -56,6 +54,9 @@ REC_USE_LIM: >-
   Documentación metodológica sobre la 7 Ola del Barómetro de Opinión Ciudadana: [Barómetro Ola 7](https://www.valencia.es/estadistica/Barometro/Metodologia7.pdf).
    
   Las entrevistas que se recogieron para la información del Barómetro se realizaron entre Diciembre de 2018 y Enero de 2019 publicándose el Barómetro el mes de febrero. Aunque los resultados se publican para el año 2018, las respuestas comprenden el intervalo Diciembre2017/Enero2018 - Diciembre2018/Enero2019. Se entrevistó un total de 1737 personas de 18 a 64 años empadronadas en la ciudad de València.
+  Documentación metodológica sobre la 20 Ola del Barómetro de Opinión Ciudadana: [Barómetro Ola 20](https://www.valencia.es/estadistica/Barometro/Metodologia20.pdf).
+   
+  Las entrevistas que se recogieron para la información del Barómetro se realizaron entre Enero de 2023 y Febrero de 2023 publicándose el Barómetro el mes de febrero. Se entrevistó un total de 2355 personas de 18 a 64 años empadronadas en la ciudad de València.
    
   Para las tasas específicas por sexo se consideran las personas de este sexo.  El diseño del barómetro, previo a la pregunta sobre este indicador, preguntaba si el entrevistado se encontraba estudiando actualmente. Esto comportaba que este pudiera considerar que la realización de un curso, taller o actividad era independiente, contestando que no.
    
