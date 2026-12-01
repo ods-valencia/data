@@ -1,4 +1,6 @@
 Year,Sexo,Value
+2025,,16.0
+2024,,14.5
 2023,,13.4
 2022,,12.0
 2021,,11.0
@@ -11,6 +13,8 @@ Year,Sexo,Value
 2014,,8.6
 2013,,9.0
 2012,,9.1
+2025,Hombres,18.1
+2024,Hombres,16.3
 2023,Hombres,14.8
 2022,Hombres,13.4
 2021,Hombres,12.4
@@ -23,6 +27,8 @@ Year,Sexo,Value
 2014,Hombres,8.8
 2013,Hombres,9.0
 2012,Hombres,9.2
+2025,Mujeres,14.1
+2024,Mujeres,13.0
 2023,Mujeres,12.1
 2022,Mujeres,10.8
 2021,Mujeres,9.8
